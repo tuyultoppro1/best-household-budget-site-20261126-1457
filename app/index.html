@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maplewood Household Budget — every dollar, in plain sight</title>
+  <meta name="description" content="Maplewood Household Budget tracks a family's income, spending, bills and savings goals for November 2026 — dashboard, transactions, budget, goals, bills and reports, all working offline.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/dashboard">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#d9a441"/><path d="M17 6 L20 13 L27 13 L21.5 17.5 L23.5 25 L17 20.5 L10.5 25 L12.5 17.5 L7 13 L14 13 Z" fill="#214d39"/></svg>
+        <span><span class="brand-name">Maplewood Budget</span><br><span class="brand-tag">The Maplewood Household · November 2026</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation"></nav>
+    </div>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Maplewood Household Budget — a demo household's real November 2026 figures.
+      Your changes are saved in this browser only (localStorage); nothing leaves your device.</p>
+      <p><a href="#" id="reset-data">Reset the demo data</a> · Built as an original entry for make.fun's household budget bounty.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
